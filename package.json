@@ -1,0 +1,13 @@
+{
+  "name": "@local/nuvio-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local MCP server to control the Nuvio app (com.nuvio.app) on a wired Android phone via adb: launch, deeplinks, input, UI dump/tap-by-text, screenshot, logcat, APK pull for RE.",
+  "main": "server.mjs",
+  "files": ["server.mjs", "README.md", "RE_NOTES.md"],
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/smoke.mjs"
+  }
+}
